@@ -1324,6 +1324,7 @@ fn is_form_edit(edit: &Edit) -> bool {
             | Edit::DeleteWidget { .. }
             | Edit::DuplicateField { .. }
             | Edit::CopyField { .. }
+            | Edit::PasteField { .. }
             | Edit::SetFieldProps { .. }
             | Edit::SetFieldImage { .. }
             | Edit::SetFieldImageTarget { .. }
